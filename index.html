@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Emilio Suárez Martín — Dermatólogo en Madrid</title>
+  <meta name="description" content="Consulta privada del Dr. Emilio Suárez Martín, especialista en Dermatología Médico-Quirúrgica y Venereología en Madrid. Calle Arrieta 11, 2º Izda. Teléfono: 915 47 38 27." />
+  <meta name="keywords" content="dermatologo Madrid, dermatologia Madrid, Dr Emilio Suarez Martin, consulta dermatologica Madrid, dermatoscopia, acne, manchas solares, extraccion lunares" />
+
+  <!-- Open Graph -->
+  <meta property="og:title"       content="Dr. Emilio Suárez Martín — Dermatólogo en Madrid" />
+  <meta property="og:description" content="Especialista en Dermatología Médico-Quirúrgica y Venereología. Consulta privada en el centro de Madrid." />
+  <meta property="og:type"        content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVBAR
+       ===================================================== -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container nav-inner">
+
+      <a href="#hero" class="nav-logo" aria-label="Inicio">
+        <span class="nav-logo-name">Dr. Emilio Suárez Martín</span>
+        <span class="nav-logo-title">Dermatólogo · Madrid</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links" id="navLinksDesktop">
+        <li><a href="#el-doctor">El Doctor</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#por-que">Por Qué el Dr. Suárez</a></li>
+        <li><a href="#contacto" class="nav-cta">Pedir Cita</a></li>
+      </ul>
+
+      <!-- Burger button (mobile only) -->
+      <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navPanel">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile overlay -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- Mobile nav panel -->
+  <div class="nav-panel" id="navPanel" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <ul class="nav-links">
+      <li><a href="#el-doctor"  class="panel-link">El Doctor</a></li>
+      <li><a href="#servicios"  class="panel-link">Servicios</a></li>
+      <li><a href="#proceso"    class="panel-link">Proceso</a></li>
+      <li><a href="#por-que"    class="panel-link">Por Qué el Dr. Suárez</a></li>
+      <li><a href="#contacto"   class="panel-link nav-cta">Pedir Cita</a></li>
+    </ul>
+  </div>
+
+
+  <!-- =====================================================
+       HERO
+       ===================================================== -->
+  <section id="hero" aria-label="Presentación">
+    <div class="hero-bg-pattern" aria-hidden="true"></div>
+    <div class="hero-grid-lines"  aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          <span>Consulta disponible · Madrid Centro</span>
+        </div>
+
+        <h1 class="hero-title">
+          Dr. <span>Emilio Suárez</span> Martín
+        </h1>
+        <p class="hero-subtitle">Dermatólogo en Madrid — Especialista Médico-Quirúrgico</p>
+        <p class="hero-desc">
+          Más de dos décadas de experiencia en el diagnóstico y tratamiento de patologías dermatológicas.
+          Atención personalizada, tecnología avanzada y un enfoque centrado en su bienestar.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">Pedir Cita</a>
+          <a href="tel:+34915473827" class="hero-phone-link">
+            <svg viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 5.5c0 9.65 7.85 17.5 17.5 17.5.83 0 1.5-.67 1.5-1.5v-3.25c0-.83-.67-1.5-1.5-1.5-.99 0-1.95-.16-2.85-.46-.28-.1-.59-.03-.8.18l-2 2C13.14 17.43 10.57 14.86 9 13.15l2-2c.21-.21.28-.52.18-.8a9.23 9.23 0 01-.46-2.85C10.72 6.67 10.05 6 9.22 6H6A1.5 1.5 0 004.5 7.5z"/>
+            </svg>
+            915 47 38 27
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value">+20<span>años</span></div>
+            <div class="hero-stat-label">Experiencia clínica</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">+8<span>k</span></div>
+            <div class="hero-stat-label">Pacientes atendidos</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">2<span></span></div>
+            <div class="hero-stat-label">Idiomas (ES / FR / EN)</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       EL DOCTOR
+       ===================================================== -->
+  <section id="el-doctor">
+    <div class="container">
+      <div class="doctor-grid">
+
+        <!-- Visual card -->
+        <div class="doctor-visual fade-up">
+          <div class="doctor-card">
+            <div class="doctor-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h3>Dr. Emilio Suárez Martín</h3>
+            <p>Médico especialista en Dermatología Médico-Quirúrgica y Venereología con consulta privada en el corazón de Madrid desde hace más de dos décadas.</p>
+            <div class="doctor-tags">
+              <span class="doctor-tag">Dermatología Clínica</span>
+              <span class="doctor-tag">Cirugía Dermatológica</span>
+              <span class="doctor-tag">Dermatología Estética</span>
+              <span class="doctor-tag">Venereología</span>
+              <span class="doctor-tag">Español · Francés · Inglés</span>
+            </div>
+          </div>
+          <div class="doctor-float-badge" aria-label="Más de 20 años de experiencia">
+            <span class="badge-num">+20</span>
+            <span class="badge-txt">años de experiencia</span>
+          </div>
+        </div>
+
+        <!-- Text info -->
+        <div class="doctor-info fade-up">
+          <span class="section-label">Sobre el Doctor</span>
+          <h2 class="section-title">Formación, Experiencia<br>y Enfoque Clínico</h2>
+          <div class="divider" aria-hidden="true"></div>
+
+          <p>
+            El Dr. Suárez Martín ejerce como especialista en Dermatología Médico-Quirúrgica y Venereología
+            en su consulta privada de la Calle Arrieta 11, en el distrito Centro de Madrid — a pasos del
+            Palacio Real y el Teatro Real. Su carrera clínica abarca el diagnóstico y tratamiento de una
+            amplia variedad de afecciones dermatológicas, desde patologías crónicas hasta procedimientos
+            quirúrgicos menores y tratamientos estéticos.
+          </p>
+          <p>
+            Con un perfil plurilingüe (español, francés e inglés), el Dr. Suárez Martín atiende a pacientes
+            nacionales e internacionales, ofreciendo siempre una comunicación clara y un trato humano.
+            Forma parte del cuadro médico de compañías como ASISA y Mapfre.
+          </p>
+
+          <div class="doctor-credentials">
+            <div class="cred-item">
+              <div class="cred-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m0-6l-9-5m9 5l9-5"/>
+                </svg>
+              </div>
+              <div class="cred-text">
+                <strong>Especialista MIR — Dermatología</strong>
+                <span>Dermatología Médico-Quirúrgica y Venereología</span>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <div class="cred-text">
+                <strong>Seguros médicos aceptados</strong>
+                <span>ASISA · Mapfre · Consulta privada</span>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </div>
+              <div class="cred-text">
+                <strong>Cita previa</strong>
+                <span>Llamada al 915 47 38 27 o visita presencial</span>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path stroke-linecap="round" d="M12 8v4l3 3"/>
+                </svg>
+              </div>
+              <div class="cred-text">
+                <strong>Más de 20 años en ejercicio</strong>
+                <span>Consulta privada en Madrid Centro desde hace más de dos décadas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SERVICIOS
+       ===================================================== -->
+  <section id="servicios">
+    <div class="container">
+      <div class="servicios-header">
+        <span class="section-label">Especialidades</span>
+        <h2 class="section-title">Servicios Dermatológicos</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-subtitle">
+          Diagnóstico y tratamiento integral de patologías dermatológicas con los medios técnicos
+          más avanzados y una atención cercana y personalizada.
+        </p>
+      </div>
+
+      <div class="servicios-grid">
+
+        <!-- 1 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+            </svg>
+          </div>
+          <h3>Consulta Dermatológica</h3>
+          <p>Exploración clínica completa y diagnóstico de enfermedades de la piel, cabello y uñas con anamnesis detallada.</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+          <h3>Dermatoscopia</h3>
+          <p>Análisis digital de lesiones pigmentadas para detección precoz de melanoma y cáncer cutáneo.</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3>Acné</h3>
+          <p>Tratamiento médico del acné en todas sus formas — desde comedones leves hasta acné quístico severo.</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+          </div>
+          <h3>Manchas Solares</h3>
+          <p>Diagnóstico y tratamiento de hiperpigmentaciones, lentigos solares y melanosis por exposición UV.</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"/>
+            </svg>
+          </div>
+          <h3>Extracción de Lunares</h3>
+          <p>Extirpación de nevus con técnica quirúrgica precisa, estudio anatomopatológico incluido si se requiere.</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+            </svg>
+          </div>
+          <h3>Dermatología Estética</h3>
+          <p>Tratamientos para mejorar la apariencia cutánea: rejuvenecimiento, texturas irregulares y cicatrices.</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.03M4 12H3"/>
+            </svg>
+          </div>
+          <h3>Cirugía Menor</h3>
+          <p>Exéresis de quistes, lipomas, verrugas, fibromas y otras lesiones benignas en consulta ambulatoria.</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="servicio-card fade-up">
+          <div class="servicio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+            </svg>
+          </div>
+          <h3>Enfermedades Crónicas</h3>
+          <p>Seguimiento y control de psoriasis, dermatitis atópica, rosácea y otras patologías de larga evolución.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROCESO
+       ===================================================== -->
+  <section id="proceso">
+    <div class="container">
+      <div class="proceso-header">
+        <span class="section-label">Cómo Funciona</span>
+        <h2 class="section-title">Su Camino hacia el Diagnóstico</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-subtitle" style="margin:0 auto;">
+          Un proceso clínico claro y eficiente, diseñado para ofrecerle la respuesta que necesita en el menor tiempo posible.
+        </p>
+      </div>
+
+      <div class="proceso-steps">
+
+        <div class="proceso-step fade-up">
+          <div class="paso-num" aria-hidden="true">1</div>
+          <h3>Consulta Inicial</h3>
+          <p>
+            Valoración completa de su historial clínico, síntomas y motivo de consulta.
+            El Dr. Suárez Martín le dedica el tiempo necesario para entender su situación.
+          </p>
+        </div>
+
+        <div class="proceso-connector" aria-hidden="true">
+          <svg viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+
+        <div class="proceso-step fade-up" style="transition-delay:.15s">
+          <div class="paso-num" aria-hidden="true">2</div>
+          <h3>Diagnóstico</h3>
+          <p>
+            Exploración dermatológica exhaustiva con dermatoscopia digital cuando sea necesario.
+            Diagnóstico preciso fundamentado en evidencia científica actualizada.
+          </p>
+        </div>
+
+        <div class="proceso-connector" aria-hidden="true">
+          <svg viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </div>
+
+        <div class="proceso-step fade-up" style="transition-delay:.3s">
+          <div class="paso-num" aria-hidden="true">3</div>
+          <h3>Plan de Tratamiento</h3>
+          <p>
+            Diseño de un plan terapéutico personalizado, con explicación detallada de cada paso,
+            seguimiento y ajuste según evolución.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       POR QUÉ EL DR. SUÁREZ
+       ===================================================== -->
+  <section id="por-que">
+    <div class="container">
+      <div class="porque-header">
+        <span class="section-label">Sus Ventajas</span>
+        <h2 class="section-title">Por Qué el Dr. Suárez Martín</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-subtitle" style="margin:0 auto;">
+          Cuatro razones por las que sus pacientes le eligen y le recomiendan.
+        </p>
+      </div>
+
+      <div class="porque-grid">
+
+        <div class="porque-card fade-up">
+          <div class="porque-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <h3>Especialista Certificado</h3>
+          <p>Especialización MIR en Dermatología Médico-Quirúrgica y Venereología. Formación rigurosa y actualización continua.</p>
+        </div>
+
+        <div class="porque-card fade-up" style="transition-delay:.1s">
+          <div class="porque-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3>Atención sin Esperas</h3>
+          <p>Consulta con cita previa para garantizar puntualidad y dedicar el tiempo suficiente a cada paciente sin prisas.</p>
+        </div>
+
+        <div class="porque-card fade-up" style="transition-delay:.2s">
+          <div class="porque-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h3>Trato Humano y Cercano</h3>
+          <p>Escucha activa y comunicación clara en español, francés e inglés. Su preocupación siempre es el bienestar del paciente.</p>
+        </div>
+
+        <div class="porque-card fade-up" style="transition-delay:.3s">
+          <div class="porque-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h3>Ubicación Privilegiada</h3>
+          <p>Consulta en pleno centro histórico de Madrid, junto al Palacio Real. Fácil acceso en metro (Ópera) y autobús.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       CONTACTO
+       ===================================================== -->
+  <section id="contacto">
+    <div class="container">
+      <div class="contacto-header">
+        <span class="section-label">Contacto</span>
+        <h2 class="section-title">Pida su Cita</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-subtitle" style="margin:0 auto;">
+          Puede contactar con la consulta por teléfono o acudir directamente a la dirección indicada.
+        </p>
+      </div>
+
+      <div class="contacto-grid">
+
+        <!-- Info cards -->
+        <div class="contacto-info">
+
+          <div class="info-card fade-up">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Teléfono</strong>
+              <a href="tel:+34915473827">915 47 38 27</a>
+            </div>
+          </div>
+
+          <div class="info-card fade-up">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Dirección</strong>
+              <a href="https://maps.google.com/?q=40.419055,-3.7109085" target="_blank" rel="noopener noreferrer">
+                Calle Arrieta, 11 — 2º Izda<br>
+                28013 Madrid (Distrito Centro)
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card fade-up">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Horario</strong>
+              <div class="horario-rows">
+                <div class="horario-row"><span class="dia">Lunes — Viernes</span><span class="hora">9:00 – 14:00 / 16:00 – 20:00</span></div>
+                <div class="horario-row"><span class="dia">Sábados</span><span class="hora">Con cita previa</span></div>
+                <div class="horario-row"><span class="dia">Domingos</span><span class="hora">Cerrado</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card fade-up">
+            <div class="info-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Seguros Aceptados</strong>
+              <div class="seguros-list">
+                <span class="seguro-badge">ASISA</span>
+                <span class="seguro-badge">Mapfre</span>
+                <span class="seguro-badge">Privado</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Google Maps -->
+        <div class="map-wrap fade-up">
+          <iframe
+            src="https://maps.google.com/maps?q=40.419055,-3.7109085&z=16&output=embed"
+            width="100%"
+            height="460"
+            style="border:0; display:block;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación de la consulta del Dr. Emilio Suárez Martín — Calle Arrieta 11, Madrid"
+            aria-label="Mapa de ubicación de la consulta"></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="footer-name">Dr. Emilio Suárez Martín</span>
+          <span class="footer-spec">Dermatólogo — Madrid</span>
+          <p>
+            Especialista en Dermatología Médico-Quirúrgica y Venereología.
+            Consulta privada en el centro histórico de Madrid con más de dos décadas de experiencia clínica.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#el-doctor">El Doctor</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#por-que">Por Qué el Dr. Suárez</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            <a href="tel:+34915473827">915 47 38 27</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span>Calle Arrieta, 11 — 2º Izda<br>28013 Madrid</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <span>Lun–Vie: 9:00–14:00 / 16:00–20:00</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Dr. Emilio Suárez Martín — Dermatólogo en Madrid. Todos los derechos reservados.</p>
+        <a href="#hero" aria-label="Volver al inicio de la página">Volver arriba &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
